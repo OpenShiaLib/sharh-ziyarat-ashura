@@ -1,0 +1,37 @@
+\توجه{بسم الله الرحمن الرحیم}
+
+\blank[big]
+در این اثر، قصد داریم به بررسی و تحلیل عمیق‌تر زیارت عاشوراء، این زیارتی که پر از احساسات ارزشمند و ارتباطی عمیق با اهل بیت علیهم السلام است، بپردازیم. این کتاب بر آن است تا سعی کند که در ارتباط با این زیارت مهم و معنوی، عمق و جامعیت مناسبی ارائه دهد.
+
+امیدواریم که این کتاب با استفاده از ادبیات و اندیشه‌های ارزشمند، فهم ما را نسبت به معانی عمیق این زیارت افزایش دهد و ما را به سوی فهم بهتر و پویایی بیشتر در این زیارت مهم هدایت کند.
+
+هدف این کتاب از این است که با بهره‌گیری از زبانی زیبا و شخصی، خواننده را در مسیری از تأمل و اندیشه‌ای عمیق به سوی پیوند با ارزش‌های زنده‌ی زیارت عاشوراء هدایت کند، تا این ارزش‌ها درونی شود و در زندگی روزمره‌اش رنگ و بویی نوین بدهد.
+
+\blank[big]
+
+%%%%%%%%%%Table of Content%%%%%%%%%%
+\definelist[section]
+\setuplist
+    [section]
+    [criterium=local,
+     %before=\blank,
+     after=\blank[medium],
+     style=bold,
+     numberalign=middle,
+     pagecolor=colZGright,
+     textcolor=colZGleft,
+     pagestyle=\lefttoright,
+     color=red,
+     ]
+     
+\definecombinedlist[Fehrest]
+\setupcombinedlist[Fehrest]
+                  [list={faraz},
+                   level=section,]
+                   
+\setuphead[title][color=colFaraz]
+\starttitle[title={فهرست:}]
+\placeFehrest
+\stoptitle
+\page
+%%%%%%%%%%End Of File%%%%%%%%%%

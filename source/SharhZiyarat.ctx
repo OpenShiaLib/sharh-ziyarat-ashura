@@ -1,0 +1,71 @@
+%besmellah
+\usepath[{./Sections/}]
+\usepath[{./Setups/}]
+\usepath[{./Symbols/}]
+
+\input{Fonts.ctx}
+\input{Theme.ctx}
+\input{Setups.ctx}
+\input{Symbols.ctx}
+\input{ToFarsi.ctx}
+
+\starttext
+\input{preface.ctx}
+\startfaraz[title=شرح فراز اول] \input{sec1.ctx} \stopfaraz
+\startfaraz[title=شرح فراز دوم] \input{sec2.ctx} \stopfaraz
+\startfaraz[title=شرح فراز سوم] \input{sec3.ctx} \stopfaraz
+\startfaraz[title=شرح فراز چهارم] \input{sec4.ctx} \stopfaraz
+\startfaraz[title=شرح فراز پنجم] \input{sec5.ctx} \input{sec6.ctx}
+\input{sec7.ctx} \stopfaraz 
+\startfaraz[title=شرح فراز ششم] \input{sec8.ctx} \input{sec9.ctx}
+\stopfaraz
+\startfaraz[title=شرح فراز هفتم] \input{sec10.ctx} \input{sec11.ctx}
+\input{sec12.ctx} \stopfaraz
+\startfaraz[title=شرح فراز هشتم] \input{sec13.ctx} \input{sec14.ctx}
+\stopfaraz
+\startfaraz[title=شرح فراز نهم] \input{sec15.ctx} \input{sec16.ctx}
+\input{sec17.ctx} \input{sec18.ctx} \stopfaraz
+\startfaraz[title=شرح فراز دهم] \input{sec19.ctx} \input{sec20.ctx}
+\stopfaraz
+\startfaraz[title=شرح فراز یازدهم] \input{sec21.ctx} \input{sec22.ctx}
+\stopfaraz
+\startfaraz[title=شرح فراز دوازدهم] \input{sec23.ctx} \input{sec24.ctx}
+\input{sec25.ctx} %\stopfaraz
+\startfaraz[title=شرح فراز سیزدهم] \input{sec26.ctx} \input{sec27.ctx}
+\input{sec28.ctx} \input{sec29.ctx} \input{sec30.ctx} \input{sec31.ctx}
+\input{sec32.ctx} \input{sec33.ctx} \input{sec34.ctx} \input{sec35.ctx}
+\input{sec36.ctx} \input{sec37.ctx} \input{sec38.ctx} \stopfaraz
+\startfaraz[title=شرح فراز چهاردهم] \input{sec39.ctx}
+\input{sec40.ctx}\stopfaraz
+\startfaraz[title=شرح فراز پانزدهم] \input{sec41.ctx} \stopfaraz
+\startfaraz[title=شرح فراز شانزدهم] \input{sec42.ctx} \stopfaraz
+\startfaraz[title=شرح فراز هفدهم] \input{sec43.ctx} \input{sec44.ctx} \stopfaraz
+\startfaraz[title=شرح فراز هجدهم] \input{sec45.ctx} \input{sec46.ctx}
+\input{sec47.ctx} \input{sec48.ctx} \input{sec49.ctx} \input{sec50.ctx}
+\input{sec51.ctx} \stopfaraz
+\startfaraz[title=شرح فراز نوزدهم] \input{sec52.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیستم] \input{sec53.ctx} \input{sec54.ctx}
+\input{sec55.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و یکم] \input{sec56.ctx} \input{sec57.ctx}
+\input{sec58.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و دوم] \input{sec59.ctx} \input{sec60.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و سوم] \input{sec61.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و چهارم] \input{sec62.ctx} \input{sec63.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و پنجم] \input{sec64.ctx} \input{sec65.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و ششم] \input{sec66.ctx} \input{sec67.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و هفتم] \input{sec68.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و هشتم] \input{sec69.ctx} \input{sec70.ctx} \stopfaraz
+\startfaraz[title=شرح فراز بیست و نهم] \input{sec71.ctx} \input{sec72.ctx} \stopfaraz
+\startfaraz[title=شرح فراز سی ام] \input{sec73.ctx} \input{sec74.ctx}
+\input{sec75.ctx} \stopfaraz
+\startfaraz[title=شرح فراز سی و یکم] \input{sec76.ctx} \input{sec77.ctx}
+\input{sec78.ctx} \input{sec79.ctx} %\input{sec80.ctx}
+\input{sec81.ctx} \input{sec82.ctx} \input{sec83.ctx}
+\input{sec84.ctx} \stopfaraz
+\startfaraz[title=شرح فراز سی و دوم] \input{sec85.ctx} \input{sec86.ctx}
+\input{sec87.ctx} \input{sec88.ctx} \input{sec89.ctx} \input{sec90.ctx}
+\input{sec91.ctx} \input{sec92.ctx}\stopfaraz
+\startfaraz[title=شرح فراز سی و سوم] \input{sec93.ctx} \stopfaraz
+\startfaraz[title=شرح فراز سی و چهارم] \input{sec94.ctx} \stopfaraz
+\input{colofon.ctx}
+\stoptext

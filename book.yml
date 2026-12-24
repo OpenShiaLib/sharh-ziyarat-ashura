@@ -1,0 +1,27 @@
+slug: sharh-ziyarat-ashura
+source_id: "Tarid"
+source_key: "tarid-fa-sharh-ziyarat-ashura"
+title:
+  original: "شرح و بررسی زیارت عاشورا"
+  en: "Sharh va Barresi-ye Ziyarat Ashura (Commentary on Ziyarat Ashura)"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "b44a799acd109481dd0da98d4465ee081307775eb87822d40ad7386c8c75491a"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: published  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "context-lmtx"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: true
