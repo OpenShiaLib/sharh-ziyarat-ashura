@@ -48,7 +48,7 @@ hero:
     <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">1- 第1節の解説：「あなたに平安がありますように」</span></a></li>
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">2- 第2節の解説：「おお、アバー・アブディッラーよ」</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">3- 第3節の解説：「あなたに平安がありますように、おお、神の使徒の子よ」</span></a></li>
-    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- 第4節の解説：「あなたに平安がありますように、おお、信徒たちの長の子よ」</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- 第4節の解説：「あなたに平安がありますように、おお、アミール・アル＝ムゥミニーンの子よ」</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">5- 第5節の解説：「そして、後継者たちの主の子よ」</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">6- 第6節の解説：「あなたと、あなたの庭に宿った魂たちに平安がありますように」</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">7- 第7節の解説：「私からあなたがた全員に、神の平安が永遠にありますように」</span></a></li>

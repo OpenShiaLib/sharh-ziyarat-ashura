@@ -48,7 +48,7 @@ hero:
     <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">1- Commentaire du 1er passage : « Que la paix soit sur toi »</span></a></li>
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">2- Commentaire du 2e passage : « Ô Aba Abdillah »</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">3- Commentaire du 3e passage : « Que la paix soit sur toi, ô fils du Messager de Dieu »</span></a></li>
-    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Commentaire du 4e passage : « Que la paix soit sur toi, ô fils du Commandeur des croyants »</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Commentaire du 4e passage : « Que la paix soit sur toi, ô fils d'Amir al-Mu'minin »</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">5- Commentaire du 5e passage : « Et fils du maître des successeurs »</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">6- Commentaire du 6e passage : « Que la paix soit sur toi et sur les âmes qui se sont posées dans ta cour »</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">7- Commentaire du 7e passage : « Sur vous tous de ma part soit la paix de Dieu à jamais »</span></a></li>

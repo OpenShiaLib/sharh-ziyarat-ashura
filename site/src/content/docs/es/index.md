@@ -48,7 +48,7 @@ hero:
     <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">1- Comentario de la 1.ª frase: «La paz sea contigo»</span></a></li>
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">2- Comentario de la 2.ª frase: «Oh Aba Abdillah»</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">3- Comentario de la 3.ª frase: «La paz sea contigo, oh hijo del Mensajero de Dios»</span></a></li>
-    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Comentario de la 4.ª frase: «La paz sea contigo, oh hijo del Príncipe de los Creyentes»</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Comentario de la 4.ª frase: «La paz sea contigo, oh hijo de Amir al-Mu'minin»</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">5- Comentario de la 5.ª frase: «E hijo del señor de los sucesores»</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">6- Comentario de la 6.ª frase: «La paz sea contigo y con las almas que descendieron en tu patio»</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">7- Comentario de la 7.ª frase: «Sobre todos vosotros, de mi parte, sea la paz de Dios para siempre»</span></a></li>

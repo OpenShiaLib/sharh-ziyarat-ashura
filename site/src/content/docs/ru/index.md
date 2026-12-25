@@ -48,7 +48,7 @@ hero:
     <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">1- Толкование 1-й фразы: «Мир тебе»</span></a></li>
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">2- Толкование 2-й фразы: «О Аба Абдиллах»</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">3- Толкование 3-й фразы: «Мир тебе, о сын Посланника Аллаха»</span></a></li>
-    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Толкование 4-й фразы: «Мир тебе, о сын Повелителя правоверных»</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">4- Толкование 4-й фразы: «Мир тебе, о сын Амира аль-Муминина»</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">5- Толкование 5-й фразы: «И сын господина преемников»</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">6- Толкование 6-й фразы: «Мир тебе и душам, что остановились у твоего двора»</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">7- Толкование 7-й фразы: «Мир Аллаха всем вам от меня навеки»</span></a></li>
